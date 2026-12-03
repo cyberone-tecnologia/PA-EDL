@@ -2631,3 +2631,6 @@ kjhg.lol
 pokeidle.io
 #Dezembro/2026 - Phishing domain
 academus-santander.certificacoesedgarabreu.com.br
+#Dezembro/2026 - Malware family ClickFix
+ttctsslre20.cc
+ttccssl20co.cc
