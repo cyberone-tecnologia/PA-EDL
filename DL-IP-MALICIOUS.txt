@@ -1408,3 +1408,5 @@
 205.172.58.170
 #Dezembro/2026 - Malware family Unknown
 47.251.54.180
+#Dezembro/2026 - Malware family Unknown
+47.251.5.25
