@@ -2634,3 +2634,6 @@ academus-santander.certificacoesedgarabreu.com.br
 #Dezembro/2026 - Malware family ClickFix
 ttctsslre20.cc
 ttccssl20co.cc
+#Dezembro/2026 - Brazil Phishing related campaign
+suanva.club
+marianomarxhssdf.lat
