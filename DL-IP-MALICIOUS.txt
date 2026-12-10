@@ -1412,3 +1412,5 @@
 47.251.5.25
 #Dezembro/2026 - Malware family Unknown
 47.251.105.207
+#Dezembro/2026 - VPN surfshark
+138.199.58.35
