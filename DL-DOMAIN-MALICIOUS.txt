@@ -2642,3 +2642,5 @@ servicesbo.com
 keyw0rd.com
 #Dezembro/2026 - Malware family Unknown
 purestreamer.com
+#Dezembro/2026 - Malware hash: 204557105228e7c4283ee8b1fab8a92a9de39f1e281b2ec8709a9f5f4ea3af8b
+hyperdownloadmanager.com
