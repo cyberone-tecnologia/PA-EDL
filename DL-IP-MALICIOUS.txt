@@ -1414,3 +1414,5 @@
 47.251.105.207
 #Dezembro/2026 - VPN surfshark
 138.199.58.35
+#Dezembro/2026 - VPN surfshark
+146.70.248.3
