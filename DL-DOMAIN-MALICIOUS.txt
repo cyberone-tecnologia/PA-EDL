@@ -2644,3 +2644,5 @@ keyw0rd.com
 purestreamer.com
 #Dezembro/2026 - Malware hash: 204557105228e7c4283ee8b1fab8a92a9de39f1e281b2ec8709a9f5f4ea3af8b
 hyperdownloadmanager.com
+#Dezembro/2026 - Malware hash: ff0383b342462079577b43814e5b07c9e3fb5b3ddfa85bf3f8200d2b79d5cb28
+notholy.com
