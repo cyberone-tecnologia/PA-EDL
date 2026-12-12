@@ -1416,3 +1416,5 @@
 138.199.58.35
 #Dezembro/2026 - VPN surfshark
 146.70.248.3
+#Dezembro/2026 - VPN tunnelbear
+208.115.225.61
