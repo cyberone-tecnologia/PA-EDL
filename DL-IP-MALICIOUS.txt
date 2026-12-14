@@ -1418,3 +1418,5 @@
 146.70.248.3
 #Dezembro/2026 - VPN tunnelbear
 208.115.225.61
+#Dezembro/2026 - Brute Force
+140.245.125.160
