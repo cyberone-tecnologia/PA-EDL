@@ -2646,3 +2646,5 @@ purestreamer.com
 hyperdownloadmanager.com
 #Dezembro/2026 - Phishing domain
 www.wepink-app.com
+#Dezembro/2026 - Malware family Malicious.behaviour
+aspserv.top
