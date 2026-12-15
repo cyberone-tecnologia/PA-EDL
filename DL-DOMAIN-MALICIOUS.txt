@@ -2648,3 +2648,5 @@ hyperdownloadmanager.com
 www.wepink-app.com
 #Dezembro/2026 - Malware family Malicious.behaviour
 aspserv.top
+#Dezembro/2026 - Malware family Unknown
+iss-scripts.com
