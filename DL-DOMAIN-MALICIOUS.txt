@@ -2650,3 +2650,5 @@ www.wepink-app.com
 aspserv.top
 #Dezembro/2026 - Malware family Unknown
 iss-scripts.com
+#Dezembro/2026 - Brazil Phishing related campaign
+voegol.site
