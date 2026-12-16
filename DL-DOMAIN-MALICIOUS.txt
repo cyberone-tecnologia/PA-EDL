@@ -2652,3 +2652,9 @@ aspserv.top
 iss-scripts.com
 #Dezembro/2026 - Brazil Phishing related campaign
 voegol.site
+#Dezembro/2026 - IIS related worm
+i.jiancai008.com
+i.zhzy999.net
+x.trustx.cc
+i.vietnam852.com
+site.jiancai008.com
