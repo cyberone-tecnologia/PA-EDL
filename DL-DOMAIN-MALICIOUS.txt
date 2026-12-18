@@ -2664,5 +2664,4 @@ download2389.mediafire.com
 ibs-portable.com
 #Dezembro/2026 - Malware family Unknown
 download2285.mediafire.com
-#Dezembro/2026 - Phishing domain
-webmail.exchangecorp.com.br
+
