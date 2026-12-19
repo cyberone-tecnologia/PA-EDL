@@ -1420,3 +1420,5 @@
 208.115.225.61
 #Dezembro/2026 - Brute Force
 140.245.125.160
+#Dezembro/2026 - VPN private internet access
+37.19.221.193
