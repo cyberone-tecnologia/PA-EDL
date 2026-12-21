@@ -2665,3 +2665,5 @@ ibs-portable.com
 #Dezembro/2026 - Malware family Unknown
 download2285.mediafire.com
 
+#Dezembro/2026 - Phishing domain
+magaluu.com
