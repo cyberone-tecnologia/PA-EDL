@@ -1422,3 +1422,5 @@
 140.245.125.160
 #Dezembro/2026 - VPN private internet access
 37.19.221.193
+#Dezembro/2026 - Malware family Unknown
+179.43.183.154
