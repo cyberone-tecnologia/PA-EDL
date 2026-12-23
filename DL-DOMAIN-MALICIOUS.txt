@@ -2673,3 +2673,5 @@ portalpendencia.com
 lakberendezom.com
 #Dezembro/2026 - Interactsh
 oast.online
+#Dezembro/2026 - Malware family Asyncrat
+filekiwi.io
