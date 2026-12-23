@@ -2669,3 +2669,5 @@ download2285.mediafire.com
 magaluu.com
 #Dezembro/2026 - Phishing domain
 portalpendencia.com
+#Dezembro/2026 - Malware family ClickFix
+lakberendezom.com
