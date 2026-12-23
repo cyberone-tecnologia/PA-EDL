@@ -1448,3 +1448,5 @@
 178.128.87.9
 #Dezembro/2026 - VPN geonode
 43.135.176.121
+#Dezembro/2026 - VPN geonode
+37.122.149.63
