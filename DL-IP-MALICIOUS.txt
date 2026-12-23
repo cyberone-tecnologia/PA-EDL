@@ -1440,3 +1440,5 @@
 128.14.145.24
 #Dezembro/2026 - Malware family Unknown
 128.14.146.156
+#Dezembro/2026 - Malware family Unknown
+23.251.102.195
