@@ -1444,3 +1444,5 @@
 23.251.102.195
 #Dezembro/2026 - VPN geonode
 38.226.243.185
+#Dezembro/2026 - Interactsh
+178.128.87.9
