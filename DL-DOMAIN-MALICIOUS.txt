@@ -2675,3 +2675,5 @@ lakberendezom.com
 oast.online
 #Dezembro/2026 - Malware family Asyncrat
 filekiwi.io
+#Dezembro/2026 - Malware family Unknown
+qd.scriptcachehub.com
