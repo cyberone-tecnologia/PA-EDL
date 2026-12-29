@@ -2677,3 +2677,5 @@ oast.online
 filekiwi.io
 #Dezembro/2026 - Malware family Unknown
 qd.scriptcachehub.com
+#Dezembro/2026 - Malware family Unknown
+lolvalue.com
