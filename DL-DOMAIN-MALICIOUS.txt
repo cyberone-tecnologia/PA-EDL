@@ -2679,3 +2679,6 @@ filekiwi.io
 qd.scriptcachehub.com
 #Dezembro/2026 - Malware family Unknown
 lolvalue.com
+#Dezembro/2026 - Phishing domain
+centralfaturasvivo.com
+
